@@ -1,0 +1,116 @@
+.navbar {
+    background-color:white;
+}
+
+
+* {
+    font-family: sans-serif;
+}
+
+.nav-item .nav-link{
+    color:green;
+    font-weight: bold;
+}
+
+#home{
+    background-image:url('https://cdn.shopify.com/s/files/1/0657/8569/2375/files/Blog_Image-1_-cute-and-aesthetic-skincare-brands-you_ll-want-on-your-vanity_Compressed.webp?v=1750809857');
+    height: 80vh;
+    width: 100vw;
+    background-size: cover;
+    background-position: center;
+}
+
+.homeheading h1{
+    color:white;
+    font-size: 50px;
+}
+.aboutheading h2{
+    color:pink
+}
+.saleheading {
+    background-image:url('https://cdn.shopify.com/s/files/1/0390/2985/files/BAU_nia_mobile_cp_banner.webp?v=1749741294');
+    height:70vh;
+    width:100vw;
+}
+.saleheading1{
+    background-image: url('https://m.media-amazon.com/images/I/61pUy6aa+aL._AC_UF350,350_QL80_.jpg');
+    height: 70vh;
+    width:100vw;
+}
+.saleheading2{
+    background-image: url('https://m.media-amazon.com/images/I/61Ty89g+DEL._AC_UF350,350_QL80_.jpg');
+    height:70vh;
+    width:100vw;
+}
+.saleheading3{
+    background-image: url('https://images-static.nykaa.com/media/catalog/product/2/f/2ff9a8b3626137_10.jpg?tr=w-500');
+    height:70vh;
+    width:100vw;
+}
+ .form{
+    padding:50px;
+    border: 1px solid pink;
+    border-radius: 6px;
+    display: block;
+    margin-bottom: 50px;
+    margin-top: 50px;
+}
+.btn{
+    background-color:palevioletred;
+    
+ }
+
+
+.form {
+    background: #fff;
+    background-color: white;
+    display:flex;
+    flex-direction: column;
+    margin-left:35%;
+    margin-top:70px;
+    width: 800px;
+    height:70vh ;
+    padding:50px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px blueviolet;
+}
+.form h2{
+    text-align:center;
+    margin-bottom: 20px;
+    color:black;
+}
+.label{
+    font-weight: bold;
+    font-size: 14px;
+    display:block;
+    margin-bottom: 8px;
+
+}
+.form input{
+    width:800px;
+    margin-left:35%;
+    width: 30%;
+    padding:15px;
+    background-color: #2563eb;
+    border:none;
+    border-radius: 8px;
+    color:white;
+    font-size: 16px;
+    cursor:pointer;
+}
+.btn:hover{
+    background-color: #1e4fcc;
+    box-shadow: 0 4px 10px black;
+}
+
+.one input{
+     
+      display: flex;
+      flex-direction: column;
+      background-color:aquamarine;
+}
+.footer h5{
+    background-color: azure;
+    color:pink
+}
+

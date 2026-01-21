@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="SkinSutra.css">
+</head>
+
+<body>
+    <h1 class="text-center mt-5 mb-5">SkinSutra</h1>
+    <section>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">BEAUTY STORE </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#about">About</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link active dropdown-toggle" href="#payments" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Payments
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="#payment">Card/UPI</a></li>
+                                <li><a class="dropdown-item" href="#payment">COD</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#payment">Others</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#Search by location">Contacts</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#sale on live" >Sale On Live!</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                        <button class="btn btn-outline-success" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </section>
+
+    <section id="home" style="margin-top: 5%; margin-left: 50px;">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mt-5 homeheading">
+                    <h1>BEAUTY STORE</h1>
+                    <button class="btn btn-success">Shop More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h1 class="text-center mt-5 mb-5">About</h1>
+        <div class="container">
+            <div class="col-12 col-lg-6 aboutheading">
+                <!--content-->
+                    <h2>Beauty bio...</h2>
+                    <P>Skin care is at the interface of cosmetics and dermatology.[1] Skin care differs from dermatology by its inclusion of non-physician professionals, such as estheticians and nursing staff. Skin care includes modifications of individual behavior and of environmental and working conditions.[2] Skin care is an essential part of wound healing, radiation therapy, and the management of some medications.</P>
+                <!--carousel-->
+                <div class=" text-center col-12">
+                    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0"
+                                class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                                aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                                aria-label="Slide 3"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="https://s.alicdn.com/@sc04/kf/Ha26c61218db14669932235869a2a0b53i.jpg"
+                                    class="d-block w-100" alt="800vw">
+                                <div class="carousel-caption d-none d-md-block">
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://images-cdn.ubuy.co.in/6942d6c556fa53fe8d04f479-anti-aging-skin-care-set-gentle-skin.jpg"
+                                    class="d-block w-100" alt="800vw">
+                                <div class="carousel-caption d-none d-md-block">
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://thefaceshop.in/cdn/shop/files/2_7a3849a2-138d-4284-9f49-3a66e9b397fd.jpg?v=1757655598"
+                                    class="d-block w-100" alt="800vw">
+                                <div class="carousel-caption d-none d-md-block">
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <section id="product">
+        <div class="container">
+            <h1 class="text-center mt-5 mb-5">Products</h1>
+            <div class="row">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card text-center p-4">
+                        <img
+                            src="https://colorwowhair.com/cdn/shop/products/CRE-4545W_CurlWowBundle_splash_800x.jpg?v=1668703489">
+                        <h3>Shampoo</h3>
+                        <p>$699</p>
+                        <button class="btn btn-success">Buy now</button>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card text-center p-4">
+                        <img
+                            src="https://pyxis.nymag.com/v1/imgs/bf8/1b4/c546e77e67607169c4c6fb8c453722e1dd-3-13-BICFaceWAsh.1x.rsquare.w1400.jpg">
+                        <h3>Face washes</h3>
+                        <p>$499</p>
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card text-center p-4">
+                        <img
+                            src="https://plumgoodness.com/cdn/shop/files/1_f1c6468a-4ad2-4e78-b73c-076f9f7767cb.jpg?v=1734514410&width=1214">
+                        <h3>Body Lotions</h3>
+                        <p>$299</p>
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card text-center p-4">
+                        <img
+                            src="https://www.dotandkey.com/cdn/shop/files/cocoastraw_1e1c95d6-5125-4dc2-846c-498bf3a0d130.jpg?v=1760692954&width=700">
+                        <h3>Lip balms</h3>
+                        <p>$399</p>
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card text-center p-4">
+                        <img src="https://edited.beautybay.com/wp-content/uploads/2023/09/JOSE0003F_1-1.jpg">
+                        <h3>Serums</h3>
+                        <p>$250</p>
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card text-center p-4">
+                        <img
+                            src="https://plumgoodness.com/cdn/shop/files/001_8b9c637a-5dd8-4178-84a1-49ad45f602d3.jpg?v=1752603093&width=460">
+                        <h3>Toner</h3>
+                        <p>$699</p>
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card text-center p-4">
+                        <img src="https://cdn.shopify.com/s/files/1/0609/6096/4855/files/FXN-ESDS80_1.png?v=1768554915">
+                        <h3>Sunscreen</h3>
+                        <p>$350</p>
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card text-center p-4">
+                        <img
+                            src="https://clarityinhindi.com/wp-content/uploads/2024/12/NIVEA-Soft-Vitamin-E-Light-Moisturiser-4-1.png">
+                        <h3>Face Cream</h3>
+                        <p>$299</p>
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sale on live!">
+        <div class="container">
+            <div class="row">
+                <h1 class="text-center mt-5 mb-5">Sale On Live!</h1>
+                <div class="col-12 text-center mt-5 saleheading">
+                    <h1>Shop By Store</h1>
+                    <button class="btn btn-primary">Shop More</button>
+                </div>
+                <div class="col-12 text-center mt-5 saleheading1">
+                    <h1>Shop By Store</h1>
+                    <button class="btn btn-primary">Shop More</button>
+                </div>
+                <div class="col-12 text-center mt-5 saleheading2">
+                    <h1>Shop By Store</h1>
+                    <button class="btn btn-primary">Shop More</button>
+                </div>
+                <div class="col-12 text-center mt-5 saleheading3">
+                    <h1>Shop By Store</h1>
+                    <button class="btn btn-primary">Shop More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="payment">
+        <div class="container">
+            <h1 class=" text-center mt-5 mb-5">Payment</h1>
+            <div class="row">
+                <div class="col-12- col-lg-7">
+                    <!--form-->
+                    <form class="form">
+                        <div class="one">
+                            <label>Full name</label>
+                            <input type="text" placeholder="Enter your Name" />
+                        </div>
+                        <div class="one">
+                            <label>Email</label>
+                            <input type="text" placeholder="Enter your email" />
+                        </div>
+
+                        <div class="one">
+                            <label>Card Number</label>
+                            <input type="text" placeholder="Enter card Number" />
+                        </div>
+
+                        <div class="one">
+                            <label>CVV</label>
+                            <input type="password" placeholder="****" />
+                        </div>
+
+                        <div class="one">
+                            <label>Expiry Date</label>
+                            <input type="text" placeholder="MM/YY" />
+                        </div>
+                        <button class="btn btn-success">make a Payment</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="mb-4">
+        <div class="container">
+            <h1 class="text-center mt-5 mb-5">Search by location</h1>
+            <div class="row">
+                <div class="col-12">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d497452.98487510934!2d77.5270677!3d13.076899!3m2!1i1024!2i768!4f13.1!2m1!1sbangalore%20loreal%20paris%20shop%20location!5e0!3m2!1sen!2sin!4v1768896132164!5m2!1sen!2sin"
+                        width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="footer mt-5" style="margin-top:10%; margin-left: 50px;">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <h5>Get to Know Us</h5>
+                    <p>About</p>
+                    <p>Careers</p>
+                    <p>Press Releases</p>
+                    <p>Science</p>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <h5>Get to Know Us</h5>
+                    <p>About</p>
+                    <p>Careers</p>
+                    <p>Press Releases</p>
+                    <p>Science</p>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <h5>Get to Know Us</h5>
+                    <p>About</p>
+                    <p>Careers</p>
+                    <p>Press Releases</p>
+                    <p>Science</p>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <h5>Get to Know Us</h5>
+                    <p>About</p>
+                    <p>Careers</p>
+                    <p>Press Releases</p>
+                    <p>Science</p>
+                </div>
+    </section>
+    <section class="text-center" style="background-color: black; color:white">
+        <h5 class="p-2">&copy; All rights goes to Rosarythomas,2026</h5>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
